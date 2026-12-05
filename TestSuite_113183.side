@@ -1,0 +1,124 @@
+{
+  "id": "c1bec67c-79de-4a71-9b8e-353b24938288",
+  "version": "2.0",
+  "name": "TestSuite_113183",
+  "url": "https://papergames.io/en/",
+  "tests": [
+    {
+      "id": "eeca9aa0-c6a3-4ec5-81fe-a73506eff5e6",
+      "name": "UserStoryTest17",
+      "commands": [
+        {
+          "id": "4c59384c-2708-453b-9213-1d12cb46539e",
+          "comment": "Abertura da página inicial do PaperGames",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2644acf1-879a-45ad-95f7-089ad0bb9b8a",
+          "comment": "Inicializada a dimensão da janela",
+          "command": "setWindowSize",
+          "target": "1920x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "58b4d843-05ae-4c09-b412-0dd497a5fed5",
+          "comment": "Cookies aceites",
+          "command": "//click",
+          "target": "css=.fc-cta-consent > .fc-button-label",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "9c917757-9090-4738-9643-2f2bc632196a",
+          "comment": "Abri a loja",
+          "command": "click",
+          "target": "css=a.nav-link[href='/en/shop']",
+          "targets": [
+            [
+              "linkText=Shop",
+              "linkText"
+            ],
+            [
+              "css=.cdk-focused",
+              "css:finder"
+            ],
+            [
+              "xpath=//a[contains(@href, '/en/shop')]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//li[2]/a",
+              "xpath:position"
+            ],
+            [
+              "xpath=//a[contains(.,'Shop')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "a4272225-de03-4230-a329-3f9b7e2f57b1",
+          "comment": "Abri a secção de moedas virtuais",
+          "command": "click",
+          "target": "xpath=//a[contains(@href,'/en/shop/virtual-coins')]",
+          "targets": [
+            [
+              "xpath=//a[contains(@href,'/en/shop/virtual-coins')]",
+              "xpath:href"
+            ],
+            [
+              "linkText=Coins",
+              "linkText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "03477c09-23f2-4d3d-b8a7-30784842d8c4",
+          "comment": "Voltei ao topo da página",
+          "command": "runScript",
+          "target": "window.scrollTo(0,0)",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "02a32e90-b227-441a-b5fc-4a4bf395daac",
+          "comment": "Verifiquei que os pacotes de moedas são apresentados",
+          "command": "waitForElementVisible",
+          "target": "css=app-currency-product",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "dcc8bbb4-8b01-4e9d-bc83-4cceb852d143",
+          "comment": "Confirmei o valor do primeiro pacote (10000 moedas)",
+          "command": "assertText",
+          "target": "css=app-currency-product h4",
+          "targets": [],
+          "value": "10000"
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "81a236d6-2891-48a8-b33c-31f18a702e0d",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "eeca9aa0-c6a3-4ec5-81fe-a73506eff5e6"
+      ]
+    }
+  ],
+  "urls": [
+    "https://papergames.io/en/"
+  ],
+  "plugins": []
+}
