@@ -105,6 +105,226 @@
       ]
     },
     {
+      "id": "5ee605f0-defe-40f8-9da4-5ee8fda769db",
+      "name": "UserStoryTest20",
+      "commands": [
+        {
+          "id": "545a9655-30ce-4320-a404-4421e49efc27",
+          "comment": "Abertura da página inicial do PaperGames",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "0bddf4ad-5056-42a3-b406-9478cae8f2f9",
+          "comment": "Inicializada a dimensão da janela",
+          "command": "setWindowSize",
+          "target": "1920x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1b35ed2e-8a5d-4e9e-82f6-512c41d3b097",
+          "comment": "Abri o plano Plus (\"Remove ads\") no rodapé",
+          "command": "click",
+          "target": "css=a.text-reset[href='/en/pricing/plus']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "60f06490-933f-4916-b1e7-676d8e3bb54e",
+          "comment": "Esperei que a página carregasse",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7fbe3d1d-9bed-4820-84a2-fb49bc8a0540",
+          "comment": "Confirmei que a página do plano Plus abriu",
+          "command": "assertTitle",
+          "target": "The ads go away. For both of you.",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "304c68a8-ff9e-4474-aa47-9359f9151b25",
+          "comment": "Voltei à página inicial",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "eaa97569-965d-4649-91ac-b5b09a855f9e",
+          "comment": "Cliquei em \"Learn more\" do plano Gruppo",
+          "command": "click",
+          "target": "css=a.btn-secondary[href='/en/pricing/gruppo']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "64e73333-3fa5-4a05-ab54-b2aa0402701b",
+          "comment": "Esperei que a página carregasse",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1e359511-c469-4284-93fc-de50f3d7938d",
+          "comment": "Confirmei que a página do plano Gruppo abriu",
+          "command": "assertTitle",
+          "target": "Gruppo plan",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "700fd9b4-4c37-485e-ba4f-01e400ac41b0",
+          "comment": "Voltei à página inicial",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7c04a650-2b6c-4764-abf3-86a3c8e6cf23",
+          "comment": "Abri \"API\" (Games as a Service) no menu",
+          "command": "click",
+          "target": "xpath=//a[@href='/en/pricing/games-as-a-service' and not(@target)]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f83d8c1e-a3e8-4891-b59b-d3b80e17b192",
+          "comment": "Esperei que a página carregasse",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1eb8bd65-c725-449c-8155-7ee0ca9f66fc",
+          "comment": "Confirmei o título da página Games as a Service",
+          "command": "assertText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "Games as a Service"
+        }
+      ]
+    },
+    {
+      "id": "0c174e05-6455-456f-bd4e-e907bdb4dfcc",
+      "name": "UserStoryTest22",
+      "commands": [
+        {
+          "id": "156dcf75-8e21-4ccc-adc0-741ef68fdd17",
+          "comment": "Abertura da página inicial do PaperGames",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "586c5597-30c7-4e55-9098-12c44ec861db",
+          "comment": "Inicializada a dimensão da janela",
+          "command": "setWindowSize",
+          "target": "1920x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "55830872-5a36-4e0d-8fad-63f0a7278367",
+          "comment": "Cliquei no jogo Connect 4 na página inicial",
+          "command": "click",
+          "target": "css=.game-item a[href='/en/connect4']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4dca9477-f0aa-463f-99a6-f8f6f2778440",
+          "comment": "Esperei que a página carregasse",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "01e61065-dda4-4ba2-874c-02d7cf2cecde",
+          "comment": "Confirmei que abriu a página do Connect 4",
+          "command": "assertText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "Connect 4 Online"
+        },
+        {
+          "id": "0d03dd44-10f4-4b89-bbf2-a45fe2730dd2",
+          "comment": "Voltei à página inicial",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "27142fcb-dc10-437e-ada2-1a0f07ff72cb",
+          "comment": "Cliquei no jogo Chess na página inicial",
+          "command": "click",
+          "target": "css=.game-item a[href='/en/chess']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "80fe016d-7ec1-4e72-a05b-4fc552a71af1",
+          "comment": "Esperei que a página carregasse",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "469b7d6c-33cd-437c-9ce8-b98d820489ab",
+          "comment": "Confirmei que abriu a página do Chess",
+          "command": "assertText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "Chess Online"
+        },
+        {
+          "id": "595ba152-8361-4952-9124-000180bbb314",
+          "comment": "Voltei à página inicial",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f28ff00d-a0e9-44c8-9be0-4bf6af2b93b6",
+          "comment": "Cliquei no jogo Sudoku na página inicial",
+          "command": "click",
+          "target": "css=.game-item a[href='/en/sudoku']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6c9b8cd7-a295-4303-a55a-c4ec951c030f",
+          "comment": "Esperei que a página carregasse",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "90041b83-f046-454f-9a06-fdfa066ded21",
+          "comment": "Confirmei que abriu a página do Sudoku",
+          "command": "assertText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "Sudoku Online"
+        }
+      ]
+    },
+    {
       "id": "1c0b9778-3c8e-4e8f-a128-48d72a9b94d1",
       "name": "UserStoryTest23",
       "commands": [
@@ -133,6 +353,14 @@
           "value": ""
         },
         {
+          "id": "c1592490-74b2-4bf5-91c5-c0eb2800b378",
+          "comment": "Esperei que a página carregasse",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
           "id": "b4239234-0afa-4681-a16e-d4885d01c21b",
           "comment": "Confirmei o título da Política de Privacidade",
           "command": "assertText",
@@ -153,6 +381,14 @@
           "comment": "Abri os Termos e Condições no rodapé",
           "command": "click",
           "target": "xpath=//a[@href='/en/blog/terms-conditions']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3cf0d2d8-7dcd-4acb-be21-3f6dcad9c557",
+          "comment": "Esperei que a página carregasse",
+          "command": "pause",
+          "target": "2000",
           "targets": [],
           "value": ""
         },
@@ -181,6 +417,14 @@
           "value": ""
         },
         {
+          "id": "d93289aa-ca6a-4336-abab-22d2a56b296a",
+          "comment": "Esperei que a página carregasse",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
           "id": "84ae59c6-783c-4bca-b073-bf8365105d88",
           "comment": "Confirmei o título da Política de Moderação de Conteúdos",
           "command": "assertText",
@@ -199,7 +443,10 @@
       "parallel": false,
       "timeout": 300,
       "tests": [
-        "eeca9aa0-c6a3-4ec5-81fe-a73506eff5e6"
+        "eeca9aa0-c6a3-4ec5-81fe-a73506eff5e6",
+        "5ee605f0-defe-40f8-9da4-5ee8fda769db",
+        "0c174e05-6455-456f-bd4e-e907bdb4dfcc",
+        "1c0b9778-3c8e-4e8f-a128-48d72a9b94d1"
       ]
     }
   ],
