@@ -103,6 +103,92 @@
           "value": "10000"
         }
       ]
+    },
+    {
+      "id": "1c0b9778-3c8e-4e8f-a128-48d72a9b94d1",
+      "name": "UserStoryTest23",
+      "commands": [
+        {
+          "id": "8c55e326-d0a1-4726-9ad9-b9fbb85d06b4",
+          "comment": "Abertura da página inicial do PaperGames",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "99430f6d-2ac1-4052-b53f-bf7a430af5ae",
+          "comment": "Inicializada a dimensão da janela",
+          "command": "setWindowSize",
+          "target": "1920x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "66948343-5039-4248-9263-ea958f901564",
+          "comment": "Abri a Política de Privacidade no rodapé",
+          "command": "click",
+          "target": "xpath=//a[@href='/en/blog/privacy-policy']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "b4239234-0afa-4681-a16e-d4885d01c21b",
+          "comment": "Confirmei o título da Política de Privacidade",
+          "command": "assertText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "Privacy Policy"
+        },
+        {
+          "id": "e20bc0ab-7357-4ad0-8966-23aa997cc581",
+          "comment": "Voltei à página inicial",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f6340b77-795c-4ac0-a852-301701bb50aa",
+          "comment": "Abri os Termos e Condições no rodapé",
+          "command": "click",
+          "target": "xpath=//a[@href='/en/blog/terms-conditions']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "27b4b5ec-8af5-4a4d-848c-86eafc50b8c9",
+          "comment": "Confirmei o título dos Termos e Condições",
+          "command": "assertText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "Terms and Conditions"
+        },
+        {
+          "id": "2cb720e8-ef23-4370-9064-8f7ab6d39db0",
+          "comment": "Voltei à página inicial",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "0084c797-9d24-4679-b96b-072e633852c7",
+          "comment": "Abri a Política de Moderação de Conteúdos no rodapé",
+          "command": "click",
+          "target": "xpath=//a[@href='/en/blog/content-moderation-policy']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "84ae59c6-783c-4bca-b073-bf8365105d88",
+          "comment": "Confirmei o título da Política de Moderação de Conteúdos",
+          "command": "assertText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "Content Moderation Policy"
+        }
+      ]
     }
   ],
   "suites": [
