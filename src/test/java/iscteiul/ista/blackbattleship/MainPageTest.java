@@ -15,13 +15,16 @@ public class MainPageTest {
     private MainPage mainPage;
 
     @BeforeEach
-    public void setUp() {
+    public void setUp() throws InterruptedException{
         driver = new ChromeDriver();
         driver.manage().window().maximize();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         driver.get("https://www.jetbrains.com/");
 
         mainPage = new MainPage(driver);
+
+        // pausa para observar a pagina carregada
+        Thread.sleep(2000);
     }
 
     @AfterEach
@@ -30,7 +33,7 @@ public class MainPageTest {
     }
 
     @Test
-    public void search() {
+    public void search() throws InterruptedException{
         mainPage.searchButton.click();
 
         WebElement searchField = driver.findElement(
@@ -47,28 +50,33 @@ public class MainPageTest {
                 By.cssSelector("input[data-test-id='search-input']")
         );
 
+        Thread.sleep(1500);
         assertEquals("Selenium", searchPageField.getAttribute("value"));
     }
 
     @Test
-    public void toolsMenu() {
+    public void toolsMenu() throws InterruptedException{
         mainPage.toolsMenu.click();
 
         WebElement menuPopup = driver.findElement(
                 By.cssSelector("div[data-test='main-submenu']")
         );
 
+        Thread.sleep(1500);
+
         assertTrue(menuPopup.isDisplayed());
     }
 
     @Test
-    public void navigationToAllTools() {
+    public void navigationToAllTools() throws InterruptedException{
         mainPage.seeDeveloperToolsButton.click();
         mainPage.findYourToolsButton.click();
 
         WebElement product = driver.findElement(
                 By.xpath("//a[@href='/idea/' and normalize-space()='IntelliJ IDEA']")
         );
+
+        Thread.sleep(1500);
 
         assertTrue(product.isDisplayed());
 
