@@ -1,17 +1,21 @@
 package iscteiul.ista.blackbattleship;
+
 import org.junit.jupiter.api.*;
 import static org.junit.jupiter.api.Assertions.*;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+
 import java.time.Duration;
 
 public class MainPageTest {
+
     private WebDriver driver;
     private MainPage mainPage;
 
-@BeforeEach    public void setUp() {
+    @BeforeEach
+    public void setUp() {
         driver = new ChromeDriver();
         driver.manage().window().maximize();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
@@ -20,7 +24,8 @@ public class MainPageTest {
         mainPage = new MainPage(driver);
     }
 
-@AfterEach    public void tearDown() {
+    @AfterEach
+    public void tearDown() {
         driver.quit();
     }
 
@@ -28,20 +33,31 @@ public class MainPageTest {
     public void search() {
         mainPage.searchButton.click();
 
-        WebElement searchField = driver.findElement(By.cssSelector("[data-test='search-input']"));
+        WebElement searchField = driver.findElement(
+                By.cssSelector("[data-test-id='search-input']")
+        );
         searchField.sendKeys("Selenium");
 
-        WebElement submitButton = driver.findElement(By.cssSelector("button[data-test='full-search-button']"));
+        WebElement submitButton = driver.findElement(
+                By.cssSelector("button[data-test='full-search-button']")
+        );
         submitButton.click();
 
-        WebElement searchPageField = driver.findElement(By.cssSelector("input[data-test='search-input']"));
-assertEquals("Selenium", searchPageField.getAttribute("value"));    }
+        WebElement searchPageField = driver.findElement(
+                By.cssSelector("input[data-test-id='search-input']")
+        );
+
+        assertEquals("Selenium", searchPageField.getAttribute("value"));
+    }
 
     @Test
     public void toolsMenu() {
         mainPage.toolsMenu.click();
 
-        WebElement menuPopup = driver.findElement(By.cssSelector("div[data-test='main-submenu']"));
+        WebElement menuPopup = driver.findElement(
+                By.cssSelector("div[data-test='main-submenu']")
+        );
+
         assertTrue(menuPopup.isDisplayed());
     }
 
@@ -50,7 +66,13 @@ assertEquals("Selenium", searchPageField.getAttribute("value"));    }
         mainPage.seeDeveloperToolsButton.click();
         mainPage.findYourToolsButton.click();
 
-        WebElement productsList = driver.findElement(By.id("products-page"));
-        assertTrue(productsList.isDisplayed());
-assertEquals("All Developer Tools and Products by JetBrains", driver.getTitle());    }
+        WebElement product = driver.findElement(
+                By.xpath("//a[@href='/idea/' and normalize-space()='IntelliJ IDEA']")
+        );
+
+        assertTrue(product.isDisplayed());
+
+        assertEquals("All Developer Tools and Products by JetBrains",
+                driver.getTitle());
+    }
 }
