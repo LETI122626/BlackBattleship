@@ -1,61 +1,58 @@
-
 package iscteiul.ista.blackbattleship;
 
 import com.codeborne.selenide.Configuration;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 
-import static com.codeborne.selenide.Selenide.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * Page Test Class for User Story 11 using Selenide.
- * Tests access to the general match history page.
+ * Tests for User Story 11: access to the general match history page.
  */
 public class UserStory11Test {
 
-    private static final String CHROME_PROFILE_PATH =
-            "C:\\Selenium\\ChromeProfile";
+    private static final String CHROME_PROFILE_PATH = "C:\\Selenium\\ChromeProfile";
+    private static final int WINDOW_WIDTH = 708;
+    private static final int WINDOW_HEIGHT = 691;
 
+    private WebDriver driver;
     private UserStory11 matchHistoryPage;
 
     /**
      * Configures the browser before each test.
      */
     @BeforeEach
-    public void setUp() {
-        Configuration.browser = "chrome";
-        Configuration.browserSize = "708x691";
-        Configuration.timeout = 10000;
-
+    void setUp() {
         ChromeOptions options = new ChromeOptions();
-        options.addArguments(
-                "--user-data-dir=" + CHROME_PROFILE_PATH
-        );
+        options.addArguments("--user-data-dir=" + CHROME_PROFILE_PATH);
 
-        Configuration.browserCapabilities = options;
+        driver = new ChromeDriver(options);
+        matchHistoryPage = new UserStory11(driver);
+        matchHistoryPage.setWindowSize(WINDOW_WIDTH, WINDOW_HEIGHT);
     }
 
     /**
      * Closes the browser after each test.
      */
     @AfterEach
-    public void tearDown() {
-        closeWebDriver();
-        Configuration.browserCapabilities = new ChromeOptions();
+    void tearDown() {
+        if (driver != null) {
+            driver.quit();
+        }
     }
 
-    /**
-     * Tests access to the general match history page.
-     */
     @Test
-    public void accessMatchHistory() {
+    void accessMatchHistory() {
+        matchHistoryPage.openMatchHistory();
 
-        // Open the match history page
-        matchHistoryPage = UserStory11.openPage();
-
-        // Verify that the page heading displays History
-        matchHistoryPage.verifyPageHeading();
+        assertEquals(
+                "History",
+                matchHistoryPage.getPageHeading(),
+                "The page heading should display History."
+        );
     }
 }

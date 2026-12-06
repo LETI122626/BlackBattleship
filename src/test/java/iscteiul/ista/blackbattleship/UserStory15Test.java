@@ -1,3 +1,4 @@
+
 package iscteiul.ista.blackbattleship;
 
 import com.codeborne.selenide.Configuration;
@@ -5,24 +6,27 @@ import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-import static com.codeborne.selenide.Selenide.*;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import static org.junit.jupiter.api.Assertions.*;
 
 /**
- * Page Test Class for User Story 15 using Selenide.
- * Tests access to the RANKA article page.
+ * Page Test Class for User Story 15.
+ * Tests access to the RANKA article page using
+ * the methods defined in the UserStory15 Page Object.
  */
 public class UserStory15Test {
 
     private UserStory15 rankaPage;
 
     /**
-     * Configures the browser before each test.
+     * Initializes the browser and the RANKA page before each test.
      */
     @BeforeEach
     public void setUp() {
-        Configuration.browser = "chrome";
-        Configuration.browserSize = "708x772";
-        Configuration.timeout = 10000;
+        driver = new ChromeDriver();
+        rankaPage = new UserStory15(driver);
     }
 
     /**
@@ -30,26 +34,36 @@ public class UserStory15Test {
      */
     @AfterEach
     public void tearDown() {
-        closeWebDriver();
+        if (driver != null) {
+            driver.quit();
+        }
     }
 
     /**
-     * Tests whether the RANKA article displays
-     * the expected elements.
+     * Tests whether the RANKA article displays the expected elements.
      */
     @Test
     public void accessRankaPage() {
 
         // Open the RANKA article page
-        rankaPage = UserStory15.openPage();
+        rankaPage.open();
+
+        // Set the browser window size
+        rankaPage.setWindowSize(708, 772);
 
         // Scroll to the top of the page
         rankaPage.scrollToTop();
 
         // Verify that the RANKA title is present
-        rankaPage.verifyRankaTitle();
+        assertTrue(
+                rankaPage.isRankaTitlePresent(),
+                "The RANKA title should be present."
+        );
 
         // Verify that the RANKA points heading is present
-        rankaPage.verifyRankaPointsHeading();
+        assertTrue(
+                rankaPage.isRankaPointsHeadingPresent(),
+                "The heading about earning RANKA points should be present."
+        );
     }
 }

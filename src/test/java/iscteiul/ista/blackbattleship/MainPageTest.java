@@ -61,13 +61,18 @@ public class MainPageTest {
         assertTrue(menuPopup.isDisplayed());
     }
 
-
     @Test
     public void navigationToAllTools() {
         mainPage.seeDeveloperToolsButton.click();
         mainPage.findYourToolsButton.click();
 
-        assertTrue(driver.getCurrentUrl().contains("/products/"));
-        assertEquals("All Developer Tools and Products by JetBrains", driver.getTitle());
+        WebElement product = driver.findElement(
+                By.xpath("//a[@href='/idea/' and normalize-space()='IntelliJ IDEA']")
+        );
+
+        assertTrue(product.isDisplayed());
+
+        assertEquals("All Developer Tools and Products by JetBrains",
+                driver.getTitle());
     }
 }

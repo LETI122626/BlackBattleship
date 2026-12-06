@@ -6,24 +6,27 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 
-import static com.codeborne.selenide.Selenide.*;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import static org.junit.jupiter.api.Assertions.*;
 
 /**
- * Page Test Class for User Story 13 using Selenide.
- * Tests access to the Friends page.
+ * Page Test Class for User Story 13.
+ * Contains the JUnit tests for the Friends page,
+ * using the methods defined in the UserStory13 Page Object.
  */
 public class UserStory13Test {
 
     private UserStory13 friendsPage;
 
     /**
-     * Configures the browser before each test.
+     * Initializes the browser and the Friends page before each test.
      */
     @BeforeEach
     public void setUp() {
-        Configuration.browser = "chrome";
-        Configuration.browserSize = "708x691";
-        Configuration.timeout = 10000;
+        driver = new ChromeDriver();
+        friendsPage = new UserStory13(driver);
     }
 
     /**
@@ -31,20 +34,27 @@ public class UserStory13Test {
      */
     @AfterEach
     public void tearDown() {
-        closeWebDriver();
+        if (driver != null) {
+            driver.quit();
+        }
     }
 
     /**
-     * Tests whether the Friends page contains
-     * the Friends element.
+     * Tests whether the Friends page contains the Friends element.
      */
     @Test
     public void accessFriendsPage() {
 
         // Open the Friends page
-        friendsPage = UserStory13.openPage();
+        friendsPage.open();
+
+        // Set the browser window size
+        friendsPage.setWindowSize(708, 691);
 
         // Verify that the Friends element is present
-        friendsPage.verifyFriendsHeading();
+        assertTrue(
+                friendsPage.isFriendsHeadingPresent(),
+                "The Friends element should be present on the page."
+        );
     }
 }

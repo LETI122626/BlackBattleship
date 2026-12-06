@@ -13,6 +13,7 @@ public class MainPage {
     public WebElement findYourToolsButton;
 
     @FindBy(css = "button[data-test='main-menu-item-action'][aria-label='Products: Open submenu']")
+    @FindBy(xpath = "//div[@data-test='main-menu-item'and @data-test-marker = 'Products']") // and @data-test-marker = 'Developer Tools']")
     public WebElement toolsMenu;
 
     @FindBy(css = "[data-test='site-header-search-action']")

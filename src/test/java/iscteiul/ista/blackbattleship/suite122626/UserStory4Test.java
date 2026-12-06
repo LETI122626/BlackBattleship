@@ -1,4 +1,4 @@
-package iscteiul.ista.blackbattleship;
+package iscteiul.ista.blackbattleship.suite122626;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
@@ -10,13 +10,13 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /**
- * Classe de testes JUnit para a User Story 19:
- * Valida o acesso à loja do PaperGames.io e a exploração da categoria de avatares "Monstros".
+ * Classe de testes JUnit para a User Story 4:
+ * Valida a navegação até à Batalha Naval e a criação de sala privada com nickname.
  */
-public class UserStory19Test {
+public class UserStory4Test {
 
     private WebDriver driver;
-    private UserStory19 userStory19;
+    private UserStory4 userStory4;
 
     /**
      * Inicializa o WebDriver do Chrome e configura a janela antes de cada teste.
@@ -25,7 +25,7 @@ public class UserStory19Test {
     public void setUp() {
         driver = new ChromeDriver();
         driver.manage().window().setSize(new Dimension(1936, 1048));
-        userStory19 = new UserStory19(driver);
+        userStory4 = new UserStory4(driver);
     }
 
     /**
@@ -39,15 +39,16 @@ public class UserStory19Test {
     }
 
     /**
-     * Testa a navegação até à loja e a abertura da coleção de avatares "Monstros".
+     * Testa o fluxo completo de acesso à Batalha Naval e criação de sala privada com o nickname "jorge".
      */
     @Test
-    public void testExplorarAvataresNaLoja() {
-        userStory19.abrirPaginaInicial();
-        userStory19.abrirLoja();
-        userStory19.selecionarCategoriaMonstros();
+    public void testCriarSalaPrivadaBatalhaNaval() {
+        userStory4.abrirPaginaInicial();
+        userStory4.selecionarBatalhaNaval();
+        userStory4.clicarCriarSalaPrivada();
+        userStory4.introduzirNicknameESubmeter("jorge");
 
-        assertTrue(userStory19.estaNaLoja(),
-                "O utilizador deveria estar na secção da loja após selecionar a categoria de avatares.");
+        assertTrue(userStory4.estaNaPaginaBatalhaNaval(),
+                "O utilizador deveria permanecer na página de Batalha Naval após criar a sala.");
     }
 }
