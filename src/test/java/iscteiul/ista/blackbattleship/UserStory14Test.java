@@ -1,6 +1,7 @@
 
 package iscteiul.ista.blackbattleship;
 
+import com.codeborne.selenide.Configuration;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -17,7 +18,6 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 public class UserStory14Test {
 
-    private WebDriver driver;
     private UserStory14 chatPage;
 
     /**

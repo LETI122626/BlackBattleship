@@ -1,52 +1,44 @@
+
 package iscteiul.ista.blackbattleship;
 
-import org.openqa.selenium.By;
-import org.openqa.selenium.Dimension;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.WebDriverWait;
+import com.codeborne.selenide.SelenideElement;
+import org.openqa.selenium.support.FindBy;
 
-import java.time.Duration;
+import static com.codeborne.selenide.Selenide.*;
+import static com.codeborne.selenide.Condition.*;
+import static com.codeborne.selenide.WebDriverConditions.*;
 
 /**
- * Page Object for User Story 11.
+ * Page Object Class for User Story 11 using Selenide.
  * Represents the general match history page.
  */
 public class UserStory11 {
 
-    private static final String MATCH_HISTORY_URL = "https://papergames.io/en/match-history";
-    private static final Duration TIMEOUT = Duration.ofSeconds(10);
+    private static final String MATCH_HISTORY_URL =
+            "https://papergames.io/en/match-history";
 
-    private static final By PAGE_HEADING = By.cssSelector("h1");
+    @FindBy(css = "h1")
+    private SelenideElement pageHeading;
 
-    private final WebDriver driver;
-    private final WebDriverWait wait;
+    /**
+     * Opens the general match history page.
+     */
+    public static UserStory11 openPage() {
+        UserStory11 page = open(
+                MATCH_HISTORY_URL,
+                UserStory11.class
+        );
 
-    public UserStory11(WebDriver driver) {
-        this.driver = driver;
-        this.wait = new WebDriverWait(driver, TIMEOUT);
+        webdriver().shouldHave(urlContaining("/en/match-history"));
+
+        return page;
     }
 
     /**
-     * Opens the general match history page and waits
-     * until the expected URL is loaded.
+     * Verifies that the page heading displays History.
      */
-    public void openMatchHistory() {
-        driver.get(MATCH_HISTORY_URL);
-
-        wait.until(
-                ExpectedConditions.urlContains("/en/match-history")
-        );
-    }
-
-    /** Sets the browser window size. */
-    public void setWindowSize(int width, int height) {
-        driver.manage().window().setSize(new Dimension(width, height));
-    }
-
-    /** Waits for the page heading to be visible and returns its text. */
-    public String getPageHeading() {
-        return wait.until(ExpectedConditions.visibilityOfElementLocated(PAGE_HEADING))
-                .getText();
+    public void verifyPageHeading() {
+        pageHeading.shouldBe(visible)
+                .shouldHave(exactText("History"));
     }
 }

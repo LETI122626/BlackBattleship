@@ -1,5 +1,6 @@
 package iscteiul.ista.blackbattleship;
 
+import com.codeborne.selenide.Configuration;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -21,6 +22,9 @@ public class UserStory11Test {
     private WebDriver driver;
     private UserStory11 matchHistoryPage;
 
+    /**
+     * Configures the browser before each test.
+     */
     @BeforeEach
     void setUp() {
         ChromeOptions options = new ChromeOptions();
@@ -31,6 +35,9 @@ public class UserStory11Test {
         matchHistoryPage.setWindowSize(WINDOW_WIDTH, WINDOW_HEIGHT);
     }
 
+    /**
+     * Closes the browser after each test.
+     */
     @AfterEach
     void tearDown() {
         if (driver != null) {
