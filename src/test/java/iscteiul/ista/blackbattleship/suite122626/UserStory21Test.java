@@ -1,4 +1,4 @@
-package iscteiul.ista.blackbattleship;
+package iscteiul.ista.blackbattleship.suite122626;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
