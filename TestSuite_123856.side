@@ -1,0 +1,193 @@
+{
+  "id": "87df1fd7-f345-40e8-a83a-fdeaaf6e5dcc",
+  "version": "2.0",
+  "name": "TestSuite_123856",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "5e0ba10a-9a58-4746-a224-cb8ea6e26536",
+    "name": "UserStoryTest1",
+    "commands": [{
+      "id": "77deb57d-406c-408b-bb05-f2ea1376de95",
+      "comment": "",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6f299727-caf1-4f20-8ce7-5761eba10cd2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .thumbnail",
+      "targets": [
+        ["css=.game-item:nth-child(1) .thumbnail", "css:finder"],
+        ["xpath=//a/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "58b469da-300a-4e19-b1ad-6f4ebfd313f4",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.h3",
+      "targets": [
+        ["css=.h3", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Battleship Online')]", "xpath:innerText"]
+      ],
+      "value": "Battleship Online"
+    }, {
+      "id": "b78ef446-0584-4c94-91a7-a56ee75ece28",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f7a321af-5f77-4bce-95f3-dec1f33b5ee1",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "5bb205e6-a86c-4c0b-99c5-a2c3ff6c0bb7",
+    "name": "UserStoryTest2",
+    "commands": [{
+      "id": "91983708-ca1b-4bd8-97d2-9842dc404fa8",
+      "comment": "",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bb953b79-3cdc-4962-be24-293ca98ab355",
+      "comment": "",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .thumbnail",
+      "targets": [
+        ["css=.game-item:nth-child(1) .thumbnail", "css:finder"],
+        ["xpath=//a/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7248240e-fe85-437f-8b33-2af689e36815",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c15490e1-2fc8-41ca-b1e8-787e3fbd7040",
+      "comment": "",
+      "command": "click",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "eaedd03f-079a-4464-9868-5fff75b8f203",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var input = document.querySelector('app-guest-registration-dialog input');\\ninput.focus();\\ninput.value = '123856';\\ninput.dispatchEvent(new Event('input', { bubbles: true }));\\ninput.dispatchEvent(new Event('change', { bubbles: true }));\\nreturn input.value;",
+      "targets": [],
+      "value": "123856"
+    }, {
+      "id": "8409072f-60b1-4804-83b3-c1af89a70756",
+      "comment": "",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continuar')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c9a7b543-7868-44d3-84c1-3f33a7dc294c",
+      "comment": "",
+      "command": "pause",
+      "target": "500",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "3ecd9caf-364a-42e9-b90c-cfbf5c788e1f",
+    "name": "UserStoryTest9",
+    "commands": [{
+      "id": "29d7ef1c-ac0c-4858-bca0-bdeafc96cf05",
+      "comment": "",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3417a9c6-78ff-4a1b-8fca-389312359d9d",
+      "comment": "",
+      "command": "click",
+      "target": "xpath=//app-header-nav/mat-toolbar/span/button",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "331a8155-e874-4016-8211-2281e2a22d61",
+      "comment": "",
+      "command": "click",
+      "target": "xpath=//app-sidenav//ul[3]/li[2]/a",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//ul[3]/li[2]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Meus torneios')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "b0d9fd64-4baf-4ddd-8eeb-41ad3b2abd79",
+    "name": "UserStoryTest16",
+    "commands": [{
+      "id": "82255da5-f260-49b9-bd44-c3d4d0e521b6",
+      "comment": "",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fd6fa5bb-600d-496d-8c66-fe237fbfb639",
+      "comment": "",
+      "command": "click",
+      "target": "xpath=//app-header-nav/mat-toolbar/span/button",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8e08a9a0-c9a6-4796-9382-274f8e776888",
+      "comment": "",
+      "command": "click",
+      "target": "xpath=//app-sidenav//ul[2]/li[2]/a",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "d7a9a2a8-7d79-49b9-9cbe-955ac27815bb",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["5e0ba10a-9a58-4746-a224-cb8ea6e26536"]
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
