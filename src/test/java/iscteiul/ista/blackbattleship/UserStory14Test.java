@@ -1,32 +1,29 @@
 
 package iscteiul.ista.blackbattleship;
 
+import com.codeborne.selenide.Configuration;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
-
-import static org.junit.jupiter.api.Assertions.*;
+import static com.codeborne.selenide.Selenide.*;
 
 /**
- * Page Test Class for User Story 14.
- * Tests access to the chat page using the methods
- * defined in the UserStory14 Page Object.
+ * Page Test Class for User Story 14 using Selenide.
+ * Tests access to the chat page.
  */
 public class UserStory14Test {
 
-    private WebDriver driver;
     private UserStory14 chatPage;
 
     /**
-     * Initializes the browser and the chat page before each test.
+     * Configures the browser before each test.
      */
     @BeforeEach
     public void setUp() {
-        driver = new ChromeDriver();
-        chatPage = new UserStory14(driver);
+        Configuration.browser = "chrome";
+        Configuration.browserSize = "708x772";
+        Configuration.timeout = 10000;
     }
 
     /**
@@ -34,9 +31,7 @@ public class UserStory14Test {
      */
     @AfterEach
     public void tearDown() {
-        if (driver != null) {
-            driver.quit();
-        }
+        closeWebDriver();
     }
 
     /**
@@ -46,15 +41,9 @@ public class UserStory14Test {
     public void accessChatPage() {
 
         // Open the chat page
-        chatPage.open();
-
-        // Set the browser window size
-        chatPage.setWindowSize(708, 772);
+        chatPage = UserStory14.openPage();
 
         // Verify that the chat page is open
-        assertTrue(
-                chatPage.isChatPageOpen(),
-                "The chat page should be open."
-        );
+        chatPage.verifyChatPageOpen();
     }
 }
