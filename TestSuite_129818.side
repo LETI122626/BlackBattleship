@@ -1,0 +1,117 @@
+{
+  "id": "71b652c8-2104-4d31-af43-781ba5c5ba2e",
+  "version": "2.0",
+  "name": "TestSuite_129818",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "c77988c9-2589-4dfa-8257-75ad30d6006c",
+    "name": "UserStoryTest11",
+    "commands": [{
+      "id": "34295c4f-cdea-465d-ac7d-07a10ceb1d1c",
+      "comment": "",
+      "command": "open",
+      "target": "/en/match-history",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "17b665a9-4d03-45e2-a50a-5a86f053b11a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "708x691",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d2d3037e-b73f-49b3-b929-5ea966977012",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=h1",
+      "targets": [],
+      "value": "History"
+    }]
+  }, {
+    "id": "1b4c8d60-9aaf-4a8d-8a46-d90a546c72c3",
+    "name": "UserStoryTest13",
+    "commands": [{
+      "id": "7a90a6df-3731-4782-8f3e-3e438184d344",
+      "comment": "",
+      "command": "open",
+      "target": "/en/friends",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0acff413-bea5-45a1-93c9-b212cd23696c",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "708x691",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d9ff6e79-2cb8-42d5-baa4-7d291abd4474",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "xpath=//*[contains(normalize-space(.),'Friends')]",
+      "targets": [],
+      "value": "Friends"
+    }]
+  }, {
+    "id": "67393311-84f6-4ada-a35a-c702bab9f7c6",
+    "name": "UserStoryTest14",
+    "commands": [{
+      "id": "e8169509-1d03-474b-b44d-0ca05aac2dbf",
+      "comment": "",
+      "command": "open",
+      "target": "/en/chat",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d69e1ed4-9d6c-4e40-8803-2a29275b6cd6",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "708x772",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "10958229-0b0c-4095-876c-25ae2be57c72",
+    "name": "UserStoryTest15",
+    "commands": [{
+      "id": "7c0e2f34-74af-41ce-8525-f5d61ff057a8",
+      "comment": "",
+      "command": "open",
+      "target": "/en/blog/ranka",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d24358b4-2195-40e7-88c5-c1f6143ed58a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "708x772",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f10ceebd-8e2b-4845-a0f6-8ccffdc8923c",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "xpath=//*[contains(normalize-space(.),'RANKA')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fc403e05-1593-40c6-bac6-cf769556762d",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "xpath=//*[contains(normalize-space(.),'How to earn RANKA points?')]",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "37a32883-233e-4ad1-89c3-3672c23c2ec2",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
