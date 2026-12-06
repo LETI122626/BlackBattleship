@@ -2,6 +2,8 @@
 
 # Product Backlog — Batalha Naval Online (PaperGames.io)
 
+## Link do vídeo de demonstração: https://youtu.be/mGVJnXoR8sI
+
 ## Membros do Grupo
 
 | Nome | Número de Aluno | GitHub |

@@ -1,7 +1,7 @@
-package TestSuit129818.tests;
+package iscteiul.ista.blackbattleship.TestSuit129818.tests;
 
 import com.codeborne.selenide.Configuration;
-import iscteiul.ista.blackbattleship.UserStory15;
+import iscteiul.ista.blackbattleship.TestSuit129818.pages.UserStory15;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

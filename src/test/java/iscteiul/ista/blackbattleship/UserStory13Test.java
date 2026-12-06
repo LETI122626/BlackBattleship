@@ -18,6 +18,7 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 public class UserStory13Test {
 
+    private WebDriver driver;
     private UserStory13 friendsPage;
 
     /**

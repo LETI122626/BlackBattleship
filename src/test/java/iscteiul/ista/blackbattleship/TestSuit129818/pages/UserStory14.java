@@ -1,5 +1,5 @@
 
-package TestSuit129818.pages;
+package iscteiul.ista.blackbattleship.TestSuit129818.pages;
 
 import static com.codeborne.selenide.Selenide.*;
 import static com.codeborne.selenide.WebDriverConditions.*;

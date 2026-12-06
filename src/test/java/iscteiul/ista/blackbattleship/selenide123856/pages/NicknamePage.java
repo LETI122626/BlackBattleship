@@ -1,6 +1,7 @@
-package selenide123856.pages;
+package iscteiul.ista.blackbattleship.selenide123856.pages;
 
 import com.codeborne.selenide.SelenideElement;
+import iscteiul.ista.blackbattleship.suite113183.pages.Cookies;
 import org.openqa.selenium.support.FindBy;
 import java.time.Duration;
 
@@ -68,6 +69,8 @@ public class NicknamePage {
         if (cookieButton.is(visible, Duration.ofSeconds(5))) {
             cookieButton.shouldBe(enabled).click();
             cookieButton.should(disappear);
+        } else {
+            Cookies.aceitarSeVisivel(5000);
         }
     }
 

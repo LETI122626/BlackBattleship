@@ -18,6 +18,7 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 public class UserStory14Test {
 
+    private WebDriver driver;
     private UserStory14 chatPage;
 
     /**

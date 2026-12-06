@@ -18,6 +18,7 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 public class UserStory15Test {
 
+    private WebDriver driver;
     private UserStory15 rankaPage;
 
     /**

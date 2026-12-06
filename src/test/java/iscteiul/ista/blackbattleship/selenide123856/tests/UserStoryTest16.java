@@ -1,4 +1,4 @@
-package selenide123856.tests;
+package iscteiul.ista.blackbattleship.selenide123856.tests;
 
 import com.codeborne.selenide.Configuration;
 import com.codeborne.selenide.logevents.SelenideLogger;
@@ -6,22 +6,22 @@ import io.qameta.allure.*;
 import io.qameta.allure.selenide.AllureSelenide;
 import org.junit.jupiter.api.*;
 
-import selenide123856.pages.BattleshipPage;
-import selenide123856.pages.NicknamePage;
-import selenide123856.pages.MyTournamentsPage;
+import iscteiul.ista.blackbattleship.selenide123856.pages.BattleshipPage;
+import iscteiul.ista.blackbattleship.selenide123856.pages.NicknamePage;
+import iscteiul.ista.blackbattleship.selenide123856.pages.ShopPage;
 
 import static com.codeborne.selenide.Selenide.*;
 
 /**
- * Acceptance test for User Story 9 using Selenide.
+ * Acceptance test for User Story 16 using Selenide.
  */
 @Epic("BlackBattleship")
-@Feature("Tournament Management")
-public class UserStoryTest9 {
+@Feature("Shop")
+public class UserStoryTest16 {
 
     private BattleshipPage battleshipPage;
     private NicknamePage nicknamePage;
-    private MyTournamentsPage myTournamentsPage;
+    private ShopPage shopPage;
 
     /**
      * Configures Selenide and the Allure listener.
@@ -41,18 +41,18 @@ public class UserStoryTest9 {
 
         battleshipPage = page(BattleshipPage.class);
         nicknamePage = page(NicknamePage.class);
-        myTournamentsPage = page(MyTournamentsPage.class);
+        shopPage = page(ShopPage.class);
     }
 
     /**
      * Verifies that a registered guest can access
-     * the My Tournaments page.
+     * the main shop page.
      */
     @Test
-    @Story("US9 - Access My Tournaments")
-    @Description("Verifies access to the My Tournaments page.")
+    @Story("US16 - Explore the main shop")
+    @Description("Verifies access to the main shop page.")
     @Severity(SeverityLevel.NORMAL)
-    public void userStoryTest9() {
+    public void userStoryTest16() {
 
         battleshipPage.openHomePage();
         battleshipPage.openBattleship();
@@ -62,9 +62,9 @@ public class UserStoryTest9 {
         nicknamePage.confirmNickname();
         nicknamePage.verifyRegistrationClosed();
 
-        myTournamentsPage.openMenu();
-        myTournamentsPage.openMyTournaments();
-        myTournamentsPage.verifyMyTournamentsPage();
+        shopPage.openMenu();
+        shopPage.openShop();
+        shopPage.verifyShopPage();
     }
 
     /**

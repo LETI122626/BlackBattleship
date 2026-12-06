@@ -1,7 +1,10 @@
-package selenide123856.pages;
+package iscteiul.ista.blackbattleship.selenide123856.pages;
 
 import com.codeborne.selenide.SelenideElement;
 import org.openqa.selenium.support.FindBy;
+import iscteiul.ista.blackbattleship.suite113183.pages.Cookies;
+
+import java.time.Duration;
 
 import static com.codeborne.selenide.Selenide.*;
 import static com.codeborne.selenide.Condition.*;
@@ -20,6 +23,9 @@ public class BattleshipPage {
 
     @FindBy(css = ".w-100:nth-child(1) .flex-grow-1")
     private SelenideElement playOption1;
+
+    @FindBy(xpath = "//button[normalize-space()='Do not consent']")
+    private SelenideElement cookieButton;
 
     @FindBy(css = ".w-100:nth-child(2) > .btn .flex-grow-1")
     private SelenideElement playOption2;
@@ -44,6 +50,15 @@ public class BattleshipPage {
     public void verifyPageTitle() {
         pageTitle.shouldBe(visible)
                 .shouldHave(exactText("Battleship Online"));
+    }
+
+    public void handleCookies() {
+        if (cookieButton.is(visible, Duration.ofSeconds(5))) {
+            cookieButton.shouldBe(enabled).click();
+            cookieButton.should(disappear);
+        } else {
+            Cookies.aceitarSeVisivel(5000);
+        }
     }
 
     /**

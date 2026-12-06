@@ -1,22 +1,24 @@
-package selenide123856.tests;
+package iscteiul.ista.blackbattleship.selenide123856.tests;
 
 import com.codeborne.selenide.Configuration;
 import com.codeborne.selenide.logevents.SelenideLogger;
 import io.qameta.allure.*;
 import io.qameta.allure.selenide.AllureSelenide;
 import org.junit.jupiter.api.*;
-import selenide123856.pages.BattleshipPage;
+import iscteiul.ista.blackbattleship.selenide123856.pages.BattleshipPage;
+import iscteiul.ista.blackbattleship.selenide123856.pages.NicknamePage;
 
 import static com.codeborne.selenide.Selenide.*;
 
 /**
- * Acceptance test for User Story 1 using Selenide.
+ * Acceptance test for User Story 2 using Selenide.
  */
 @Epic("BlackBattleship")
-@Feature("Access Battleship")
-public class UserStoryTest1 {
+@Feature("Player Registration")
+public class UserStoryTest2 {
 
     private BattleshipPage battleshipPage;
+    private NicknamePage nicknamePage;
 
     /**
      * Configures Selenide and the Allure listener.
@@ -35,21 +37,26 @@ public class UserStoryTest1 {
         );
 
         battleshipPage = page(BattleshipPage.class);
+        nicknamePage = page(NicknamePage.class);
     }
 
     /**
-     * Verifies access to the Battleship game
-     * and the availability of its play options.
+     * Verifies that a guest can enter and confirm
+     * a nickname before playing Battleship.
      */
     @Test
-    @Story("US1 - Access the Battleship game")
-    @Description("Verifies that the user can access Battleship.")
+    @Story("US2 - Define nickname")
+    @Description("Verifies guest nickname registration.")
     @Severity(SeverityLevel.CRITICAL)
-    public void userStoryTest1() {
+    public void userStoryTest2() {
         battleshipPage.openHomePage();
         battleshipPage.openBattleship();
-        battleshipPage.verifyPageTitle();
-        battleshipPage.verifyPlayOptions();
+
+        nicknamePage.openRegistration();
+        nicknamePage.enterNickname("123856");
+        nicknamePage.verifyNickname("123856");
+        nicknamePage.confirmNickname();
+        nicknamePage.verifyRegistrationClosed();
     }
 
     /**
