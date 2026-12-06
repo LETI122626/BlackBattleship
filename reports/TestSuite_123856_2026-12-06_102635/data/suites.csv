@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Verifies access to the main shop page.","15241","userStoryTest16()","","2026-12-06","passed","2026-12-06","","selenide123856.tests.UserStoryTest16","selenide123856.tests.UserStoryTest16","userStoryTest16"
+"Verifies access to the My Tournaments page.","15399","userStoryTest9()","","2026-12-06","passed","2026-12-06","","selenide123856.tests.UserStoryTest9","selenide123856.tests.UserStoryTest9","userStoryTest9"
+"Verifies guest nickname registration.","14255","userStoryTest2()","","2026-12-06","passed","2026-12-06","","selenide123856.tests.UserStoryTest2","selenide123856.tests.UserStoryTest2","userStoryTest2"
+"Verifies that the user can access Battleship.","10502","userStoryTest1()","","2026-12-06","passed","2026-12-06","","selenide123856.tests.UserStoryTest1","selenide123856.tests.UserStoryTest1","userStoryTest1"
