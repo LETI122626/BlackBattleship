@@ -1,0 +1,641 @@
+{
+  "id": "e0a9574a-0082-4560-a89f-522189b0e36d",
+  "version": "2.0",
+  "name": "TestSuite_122626",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "c1f4ad4e-f87c-4a47-b20b-67b946721d99",
+    "name": " user story 4",
+    "commands": [{
+      "id": "430ce88f-85dc-4b9b-bb7f-ef401f075526",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7be94379-b417-4914-b41c-abf6fc06caf3",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9bf8fdc0-3d92-479c-87ba-6d7151c5e522",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.game-item:nth-child(7) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(7) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Gamão']", "xpath:img"],
+        ["xpath=//div[7]/a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ebac3c46-d96f-4df0-9182-6e98c3f390f8",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.game-item:nth-child(7) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(7) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Gamão']", "xpath:img"],
+        ["xpath=//div[7]/a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2f5d41f2-b0d3-48a9-a6ee-6331e86ba5e9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cdk-focused > .hide-if-collapsed",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//ul[3]/li/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Batalha Naval')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "338d774d-e08e-4d6d-91b7-92e89fcf003a",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.btn-secondary:nth-child(2)",
+      "targets": [
+        ["css=.btn-secondary:nth-child(2)", "css:finder"],
+        ["xpath=//app-juicy-button[4]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "430ac7c7-6d18-4024-9103-9fd4c4c87669",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.btn-secondary:nth-child(2)",
+      "targets": [
+        ["css=.btn-secondary:nth-child(2)", "css:finder"],
+        ["xpath=//app-juicy-button[4]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8e30a875-bfda-46e8-a8f1-78dc7cfb3d91",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e86384fa-1e68-4e73-a2ca-fe5270cbdc55",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0bd7de3f-e6d0-4547-8a4f-653df1f0e3e8",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1d2d1131-7541-4013-96b0-d9dec7d76834",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6e60bdff-e9c9-4d0c-aa81-baa8b58b29a5",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "09b1cb53-1419-47cb-8676-7981c0fb7087",
+      "comment": "",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "jorge"
+    }, {
+      "id": "dcf13c64-9735-44c9-a673-0e68efbe47a4",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "e8246249-fe01-48ac-b74b-ea3e881dd6de",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continuar')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "4abd59fb-6f28-4ab9-a454-7edfcedd9509",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continuar')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "4eb2f8ed-7745-48f2-a607-6d418d8132cc",
+    "name": "user story 7",
+    "commands": [{
+      "id": "3db5b8d7-2b83-4fdf-924a-a677cd9c292a",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2841a356-9bd2-497b-8225-7ee28bd6e10f",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9059f9ab-5bec-4f14-9e06-b9d1aeedd980",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.game-item:nth-child(3) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(3) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Lig 4']", "xpath:img"],
+        ["xpath=//div[3]/a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2b3c374f-1889-421e-9d85-460b93082d2e",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.game-item:nth-child(3) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(3) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Lig 4']", "xpath:img"],
+        ["xpath=//div[3]/a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "50bac71b-62a2-4b10-9897-cafd6c01677f",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.game-item:nth-child(2) .text-light",
+      "targets": [
+        ["css=.game-item:nth-child(2) .text-light", "css:finder"],
+        ["xpath=//div[2]/a/div/h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'Jogo da Velha')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "8a3e1cf5-56f0-46da-b765-cb0a9cec6b7c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.game-item:nth-child(6) > a",
+      "targets": [
+        ["css=.game-item:nth-child(6) > a", "css:finder"],
+        ["xpath=(//a[contains(@href, '/pt-br/damas')])[2]", "xpath:href"],
+        ["xpath=//div[6]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a8c7292d-20e0-479f-90b1-b648c26bb252",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b888cf0e-4d37-4e86-92a6-7a25889d8071",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.nav-item:nth-child(11) .hide-if-collapsed",
+      "targets": [
+        ["css=.nav-item:nth-child(11) .hide-if-collapsed", "css:finder"],
+        ["xpath=//li[10]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Gin Rummy')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "8c22a533-9cd9-482b-8ead-e70854bc5f7e",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.nav-item:nth-child(11) .hide-if-collapsed",
+      "targets": [
+        ["css=.nav-item:nth-child(11) .hide-if-collapsed", "css:finder"],
+        ["xpath=//li[10]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Gin Rummy')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "415df43b-c713-4c54-b078-1c4cab7c70d0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cdk-focused > .hide-if-collapsed",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//li[14]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Guias de jogo')]", "xpath:innerText"]
+      ],
+      "value": "",
+      "opensWindow": true,
+      "windowHandleName": "win2840",
+      "windowTimeout": 2000
+    }, {
+      "id": "0b6b99df-d98a-4107-93a5-0491315819d6",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${win2840}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "60c067fd-4f88-469e-a124-af90602f5b36",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Game Guides",
+      "targets": [
+        ["linkText=Game Guides", "linkText"],
+        ["css=.menu__link--active", "css:finder"],
+        ["xpath=//a[contains(text(),'Game Guides')]", "xpath:link"],
+        ["xpath=//div[@id='__docusaurus_skipToContent_fallback']/div/div/aside/div/div/nav/ul/li/div/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '/docs/game-guides/')])[2]", "xpath:href"],
+        ["xpath=//li/div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Game Guides')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "77a1eb6e-451f-40a7-a7f2-6585c7a97f84",
+      "comment": "",
+      "command": "click",
+      "target": "css=.menu__list-item-collapsible--active > .clean-btn",
+      "targets": [
+        ["css=.menu__list-item-collapsible--active > .clean-btn", "css:finder"],
+        ["xpath=(//button[@type='button'])[4]", "xpath:attributes"],
+        ["xpath=//div[@id='__docusaurus_skipToContent_fallback']/div/div/aside/div/div/nav/ul/li/div/button", "xpath:idRelative"],
+        ["xpath=//li/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ad0ce78c-8dd7-44a5-82c6-588f7f7d6ec1",
+      "comment": "",
+      "command": "click",
+      "target": "css=.menu__list-item-collapsible--active > .clean-btn",
+      "targets": [
+        ["css=.menu__list-item-collapsible--active > .clean-btn", "css:finder"],
+        ["xpath=(//button[@type='button'])[4]", "xpath:attributes"],
+        ["xpath=//div[@id='__docusaurus_skipToContent_fallback']/div/div/aside/div/div/nav/ul/li/div/button", "xpath:idRelative"],
+        ["xpath=//li/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "ef8e26bf-392d-4073-9e19-28d2dc2738e1",
+    "name": "story user 19",
+    "commands": [{
+      "id": "512b558a-848a-4ed5-8a3c-1fe9ecb5df7d",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "471f1ccc-0f7c-45d2-8d72-42163b45f8e2",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7d53e3ca-8ab6-4be7-a3ad-a2044fc15ead",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.game-item:nth-child(2) .thumbnail",
+      "targets": [
+        ["css=.game-item:nth-child(2) .thumbnail", "css:finder"],
+        ["xpath=//div[2]/a/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "918332d5-0af8-44dd-baf6-6db8c6cc5b4f",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.game-item:nth-child(2) .thumbnail",
+      "targets": [
+        ["css=.game-item:nth-child(2) .thumbnail", "css:finder"],
+        ["xpath=//div[2]/a/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c9b0ef34-aede-4027-8635-49cc39cf4d68",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Amigos",
+      "targets": [
+        ["linkText=Amigos", "linkText"],
+        ["css=.nav:nth-child(1) > .nav-item:nth-child(2) > .mat-mdc-tooltip-trigger", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/friends')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Amigos')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "14c1f082-f340-4a6f-8cb8-a2998fc6c808",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=Amigos",
+      "targets": [
+        ["linkText=Amigos", "linkText"],
+        ["css=.nav:nth-child(1) > .nav-item:nth-child(2) > .mat-mdc-tooltip-trigger", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/friends')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Amigos')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "2a22a708-c503-45f2-a135-ddda9a064ebb",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Mensagens",
+      "targets": [
+        ["linkText=Mensagens", "linkText"],
+        ["css=.align-items-center:nth-child(1)", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/chat')]", "xpath:href"],
+        ["xpath=//a", "xpath:position"],
+        ["xpath=//a[contains(.,'Mensagens')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0cc3c646-356f-4bd7-a57b-2d408a5eb588",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Amigos",
+      "targets": [
+        ["linkText=Amigos", "linkText"],
+        ["css=.nav:nth-child(1) > .nav-item:nth-child(2) > .mat-mdc-tooltip-trigger", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/friends')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Amigos')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "febd6f81-8df5-48a7-8bd2-125c8c8100b3",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=Amigos",
+      "targets": [
+        ["linkText=Amigos", "linkText"],
+        ["css=.nav:nth-child(1) > .nav-item:nth-child(2) > .mat-mdc-tooltip-trigger", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/friends')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Amigos')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c39c5419-478c-4ff4-9c62-a6eca2554608",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "890d6561-fb46-4439-9d33-c7cf2ae44b17",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.nav:nth-child(1) > .nav-item:nth-child(3) .hide-if-collapsed",
+      "targets": [
+        ["css=.nav:nth-child(1) > .nav-item:nth-child(3) .hide-if-collapsed", "css:finder"],
+        ["xpath=//li[3]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Histórico')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "5f55c61d-b2c3-4ead-9575-44b30063e938",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.nav:nth-child(1) > .nav-item:nth-child(3) .hide-if-collapsed",
+      "targets": [
+        ["css=.nav:nth-child(1) > .nav-item:nth-child(3) .hide-if-collapsed", "css:finder"],
+        ["xpath=//li[3]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Histórico')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "5b426b8f-29af-4853-89a2-d487f72ff695",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Loja",
+      "targets": [
+        ["linkText=Loja", "linkText"],
+        ["css=.nav-item:nth-child(2) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/shop')]", "xpath:href"],
+        ["xpath=//ul[2]/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Loja')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "4a443997-7e92-4e4d-9c0b-7a48a4ceaa16",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=Loja",
+      "targets": [
+        ["linkText=Loja", "linkText"],
+        ["css=.nav-item:nth-child(2) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/shop')]", "xpath:href"],
+        ["xpath=//ul[2]/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Loja')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "2dda1930-7af3-48ce-9a1a-32ed0e97345c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cdk-focused > .hide-if-collapsed",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//ul[2]/li[2]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Loja')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "11cd87b1-efdc-4c48-8a95-4828270b1783",
+      "comment": "",
+      "command": "click",
+      "target": "css=.box-shadow-1:nth-child(2) .w-75",
+      "targets": [
+        ["css=.box-shadow-1:nth-child(2) .w-75", "css:finder"],
+        ["xpath=//img[@alt='Monstros']", "xpath:img"],
+        ["xpath=//div[2]/a/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "97a23e81-5b96-4e6a-b7b0-0c397d6b714f",
+    "name": "user story 21",
+    "commands": [{
+      "id": "47fc7ffc-5b29-48fb-9e04-1c6a3653d4e5",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8b3a3c9d-bcd2-462b-bc1a-624324284c72",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1936x1048",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "56f284eb-9bae-4d80-9917-71e0cd072655",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.game-item:nth-child(4) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(4) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Gomoku']", "xpath:img"],
+        ["xpath=//div[4]/a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a44ece4b-680b-4782-9a8e-fc7735331eca",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.game-item:nth-child(4) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(4) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Gomoku']", "xpath:img"],
+        ["xpath=//div[4]/a/div/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c8d528fe-b37c-4b7a-82f6-20748c53515d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Loja",
+      "targets": [
+        ["linkText=Loja", "linkText"],
+        ["css=.nav-item:nth-child(2) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/shop')]", "xpath:href"],
+        ["xpath=//ul[2]/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Loja')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "73c98668-af09-467d-9b7a-d114166a5116",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=Loja",
+      "targets": [
+        ["linkText=Loja", "linkText"],
+        ["css=.nav-item:nth-child(2) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/shop')]", "xpath:href"],
+        ["xpath=//ul[2]/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Loja')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "287645b7-6593-4190-b1ea-f4a8001b81b5",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4b861913-e57e-4d4d-bf61-217c3d83fdae",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8c0b27cf-c22e-469e-8a05-2058ea63e43d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Changelog",
+      "targets": [
+        ["linkText=Changelog", "linkText"],
+        ["css=.nav:nth-child(7) > .nav-item:nth-child(2) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Changelog')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/pt-br/changelog')]", "xpath:href"],
+        ["xpath=//ul[7]/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Changelog')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "24af3eca-86a5-4710-8971-2237bce365da",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Changelog",
+      "targets": [
+        ["linkText=Changelog", "linkText"],
+        ["css=.nav:nth-child(7) > .nav-item:nth-child(2) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'Changelog')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/pt-br/changelog')]", "xpath:href"],
+        ["xpath=//ul[7]/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Changelog')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "71fe878d-2090-4dab-99c5-1c5ca0e4faf2",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=Changelog",
+      "targets": [
+        ["linkText=Changelog", "linkText"],
+        ["css=.nav-link-active", "css:finder"],
+        ["xpath=//a[contains(text(),'Changelog')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/pt-br/changelog')]", "xpath:href"],
+        ["xpath=//ul[7]/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Changelog')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "9714f1d8-3f9c-49d3-8c2a-7c0321ac13b1",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}

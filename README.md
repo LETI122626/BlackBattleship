@@ -7,7 +7,7 @@
 | Nome | Número de Aluno | GitHub |
 | :--- | :---: | :--- |
 | Dragos Ariton | 113183 | LETI-113183 |
-| Jorge Fernandes | 122626 | LETI-122626 |
+| Jorge Fernandes | 122626 | LETI122626 |
 | Tiago Vaz | 123856 | LETI-123856 |
 | Inês Aleixo | 129818 | LETI-129818 |
 
