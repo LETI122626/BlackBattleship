@@ -1,65 +1,51 @@
-
 package iscteiul.ista.blackbattleship;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 
-import java.time.Duration;
-
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * Test Class for User Story 11.
- * Tests access to the general match history page.
+ * Tests for User Story 11: access to the general match history page.
  */
 public class UserStory11Test {
+
+    private static final String CHROME_PROFILE_PATH = "C:\\Selenium\\ChromeProfile";
+    private static final int WINDOW_WIDTH = 708;
+    private static final int WINDOW_HEIGHT = 691;
 
     private WebDriver driver;
     private UserStory11 matchHistoryPage;
 
     @BeforeEach
-    public void setUp() {
-        driver = new ChromeDriver();
+    void setUp() {
+        ChromeOptions options = new ChromeOptions();
+        options.addArguments("--user-data-dir=" + CHROME_PROFILE_PATH);
 
-        driver.manage().window().maximize();
-
-        driver.manage().timeouts()
-                .implicitlyWait(Duration.ofSeconds(10));
-
+        driver = new ChromeDriver(options);
         matchHistoryPage = new UserStory11(driver);
+        matchHistoryPage.setWindowSize(WINDOW_WIDTH, WINDOW_HEIGHT);
     }
 
     @AfterEach
-    public void tearDown() {
+    void tearDown() {
         if (driver != null) {
             driver.quit();
         }
     }
 
-    /**
-     * Tests whether the match history page opens
-     * and displays the authentication message.
-     */
     @Test
-    public void accessMatchHistory() {
-
+    void accessMatchHistory() {
         matchHistoryPage.openMatchHistory();
 
-        matchHistoryPage.waitForAuthenticationMessage();
-
-        assertTrue(
-                matchHistoryPage.getCurrentUrl().contains("/en/match-history"),
-                "The match history URL is incorrect."
-        );
-
-        assertTrue(
-                matchHistoryPage.getPageText()
-                        .contains("You are not authenticated"),
-                "The authentication message was not displayed."
+        assertEquals(
+                "History",
+                matchHistoryPage.getPageHeading(),
+                "The page heading should display History."
         );
     }
 }
