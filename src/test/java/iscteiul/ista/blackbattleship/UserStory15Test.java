@@ -1,4 +1,3 @@
-
 package iscteiul.ista.blackbattleship;
 
 import com.codeborne.selenide.Configuration;
@@ -8,6 +7,7 @@ import org.junit.jupiter.api.Test;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -26,7 +26,13 @@ public class UserStory15Test {
      */
     @BeforeEach
     public void setUp() {
-        driver = new ChromeDriver();
+        ChromeOptions options = new ChromeOptions();
+        options.addArguments("--headless=new");
+        options.addArguments("--no-sandbox");
+        options.addArguments("--disable-dev-shm-usage");
+        options.addArguments("--window-size=1920,1080");
+
+        driver = new ChromeDriver(options);
         rankaPage = new UserStory15(driver);
     }
 
